@@ -2008,7 +2008,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3745,7 +3745,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3863,7 +3863,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4007,8 +4007,8 @@
       "name": "Zaman Yığın — yıl yıl üst üste binen sahne kartları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
@@ -4156,52 +4156,71 @@
         "tekAcik": true,
         "ilkAcik": true,
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "title": {
+          "tr": "Sıkça sorulan sorular",
+          "en": "Frequently asked questions",
+          "ar": "الأسئلة الشائعة"
+        },
+        "description": {
+          "tr": "Merak edilenler ve kısa yanıtlar.",
+          "en": "Common questions and short answers.",
+          "ar": "أسئلة متكررة وإجابات موجزة."
+        }
       },
       "data": [
         {
-          "soru": {
+          "question": {
             "tr": "Önkayıt görüşmesi nasıl yapılır?",
             "en": "How does the pre-enrolment meeting work?",
             "ar": "كيف يتم لقاء التسجيل المسبق؟"
           },
-          "cevap": {
+          "answer": {
             "tr": "Önkayıt sayfasından randevu oluşturursunuz; görüşmede okulu gezer, kademe programını ve kayıt adımlarını konuşuruz.",
             "en": "You book via the pre-enrolment page; at the meeting we tour the school and discuss the level programme and enrolment steps.",
             "ar": "تحجز عبر صفحة التسجيل المسبق، وفي اللقاء نتجول في المدرسة ونناقش برنامج المرحلة وخطوات التسجيل."
           }
         },
         {
-          "soru": {
+          "question": {
             "tr": "Kayıt için hangi belgeler gerekir?",
             "en": "Which documents are needed for enrolment?",
             "ar": "ما الوثائق المطلوبة للتسجيل؟"
           },
-          "cevap": {
+          "answer": {
             "tr": "Kimlik belgesi, önceki okuldan nakil bilgisi ve veli aydınlatma metninin onayı istenir.",
             "en": "An ID document, transfer information from the previous school and approval of the parent privacy notice are requested.",
             "ar": "يُطلب مستند هوية ومعلومات النقل من المدرسة السابقة وموافقة على نص إشعار الخصوصية."
           }
         },
         {
-          "soru": {
+          "question": {
             "tr": "Okulda çocuk fotoğrafı paylaşılır mı?",
             "en": "Are photos of children shared?",
             "ar": "هل تُنشر صور الأطفال؟"
           },
-          "cevap": {
+          "answer": {
             "tr": "Hayır; çocuk fotoğrafı ve adı yalnızca velinin açık rızasıyla paylaşılabilir. Bu demo sitede hiç çocuk görseli yoktur.",
             "en": "No; photos and names of children can be shared only with the parent’s explicit consent. This demo site contains no images of children.",
             "ar": "لا؛ لا تُنشر صور الأطفال وأسماؤهم إلا بموافقة صريحة من ولي الأمر. وليس في هذا الموقع التجريبي أي صور أطفال."
           }
         },
         {
-          "soru": {
+          "question": {
             "tr": "Sınav istatistikleri neden yok?",
             "en": "Why are there no exam statistics?",
             "ar": "لماذا لا توجد إحصاءات امتحانات؟"
           },
-          "cevap": {
+          "answer": {
             "tr": "Sınav sonuçları yalnızca doğrulanabilir ve güncel olduğunda paylaşılır; demo sitede kurgusal rakam yayımlanmaz.",
             "en": "Exam results are shared only when verifiable and current; no fictional figures are published on the demo.",
             "ar": "لا تُنشر نتائج الامتحانات إلا إذا كانت قابلة للتحقق وحديثة؛ ولا تُنشر أرقام افتراضية في الموقع التجريبي."
@@ -4232,7 +4251,7 @@
       "local": "body",
       "desing": {
         "img": "egitim-sinif-1.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Bilgi Fidanı Okulları",
           "en": "Bilgi Fidani Schools",
@@ -5607,8 +5626,8 @@
       "name": "Zaman Yığın — yıl yıl üst üste binen sahne kartları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
@@ -5762,7 +5781,7 @@
       "name": "Sayfa Bölünmüş — renkli yapışkan başlık paneli + içerik",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
